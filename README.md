@@ -21,16 +21,19 @@ I enjoy solving complex problems, building systems that scale, and delivering hi
 ## 🛠️ Skills & Technologies
 
 **Languages:**  
-JavaScript, TypeScript, SQL, Java  
+JavaScript, TypeScript, Go, Python, Kotlin  
 
 **Backend / Server:**  
-NestJS, Node.js, Express.js, Spring Boot  
+NestJS, Node.js, Express.js
+
+**Mobile Development:**  
+Flutter
 
 **Databases & Storage:**  
 PostgreSQL, MySQL, MongoDB, Redis  
 
 **Cloud / DevOps:**  
-AWS, Docker  
+AWS, Docker, Kubernetes  
 
 **Frontend:**  
 React, Next.js  
